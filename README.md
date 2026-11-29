@@ -15,7 +15,7 @@ This repository contains a compact, educational implementation of the Diffie-Hel
 
 <div align="center">
 
-![Diffie-Hellman Explanation](Diffie-Hellman%20Explanation.png)
+![Diffie-Hellman Explanation](docs/images/diffie-hellman-explanation.png)
 
 </div>
 
@@ -39,9 +39,9 @@ This repository contains a compact, educational implementation of the Diffie-Hel
 
 ### Installation & Run
 ```bash
-git clone https://github.com/patricnilackshan/Diffie-Hellman-KeyExchange.git
-cd Diffie-Hellman-KeyExchange
-python key_exchange.py
+git clone https://github.com/patricnilackshan/diffie-hellman-key-exchange.git
+cd diffie-hellman-key-exchange
+python3 src/key_exchange.py
 ```
 
 Follow the prompts: each party enters a private key, the script prints the matching public key to share, and after public keys are exchanged it computes and displays each party's shared secret. When done correctly, both shared secrets match.
@@ -49,9 +49,13 @@ Follow the prompts: each party enters a private key, the script prints the match
 ## Project Structure
 
 ```
-Diffie-Hellman-KeyExchange/
-├── key_exchange.py              # Interactive key-exchange implementation
-├── Diffie-Hellman Explanation.png  # Diagram of the protocol
+diffie-hellman-key-exchange/
+├── src/
+│   └── key_exchange.py                  # Interactive key-exchange implementation
+├── docs/
+│   └── images/
+│       └── diffie-hellman-explanation.png  # Diagram of the protocol
+├── LICENSE
 └── README.md
 ```
 
